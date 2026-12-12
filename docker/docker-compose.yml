@@ -1,0 +1,20 @@
+services:
+  bot:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: translate-bot:latest
+    container_name: translate-bot
+    restart: unless-stopped
+    env_file:
+      # Optional so `docker compose config` works before credentials are set.
+      - path: .env
+        required: false
+    environment:
+      # Persistence goes into the mounted volume so settings survive restarts.
+      PERSISTENCE_FILE: /app/data/conversationbot
+    volumes:
+      - bot-data:/app/data
+
+volumes:
+  bot-data:

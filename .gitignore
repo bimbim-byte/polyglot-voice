@@ -1,0 +1,41 @@
+# ===== Kredensial / rahasia =====
+API_token.py
+.env
+docker/.env
+
+# ===== Cadangan history git sementara =====
+.git-sha1-backup/
+.git-sha256-backup/
+
+# ===== Artefak runtime =====
+conversationbot
+voice/
+output/
+*.mp3
+
+# ===== Python cache =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# ===== Test / tooling cache =====
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ===== Environment =====
+.venv/
+venv/
+env/
+.conda/
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+
+# ===== OS =====
+.DS_Store
+Thumbs.db

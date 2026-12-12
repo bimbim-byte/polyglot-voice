@@ -1,0 +1,17 @@
+China:cn
+Deutschland:de
+English:com
+France:fr
+Hongkong:com.hk
+India:co.in
+Indonesia:co.id
+Italia:it
+Japan:co.jp
+Korea:co.kr
+Polska:pl
+Russia:Ru
+Taiwan:com.tw
+Turkey:com.tr
+UK:co.uk
+Ukraine:com.ua
+Vietnam:com.vn

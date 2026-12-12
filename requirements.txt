@@ -1,0 +1,6 @@
+python-telegram-bot>=21.0,<23.0
+gTTS>=2.2.4
+googletrans==4.0.2
+python-vlc>=3.0.12181
+pyperclip>=1.8.2
+requests>=2.25
