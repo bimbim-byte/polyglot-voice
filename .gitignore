@@ -29,7 +29,6 @@ htmlcov/
 .venv/
 venv/
 env/
-.conda/
 
 # ===== IDE =====
 .vscode/

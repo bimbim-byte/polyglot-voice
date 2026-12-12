@@ -2,12 +2,11 @@
 
 Run with::
 
-    conda activate xmypro
-    python -m pytest tests/ -v
-
-Or without pytest (stdlib only)::
-
     python -m unittest discover -s tests -v
+
+Network-dependent (live) tests are skipped unless ``SKIP_LIVE=0`` is set::
+
+    SKIP_LIVE=0 python -m unittest discover -s tests -v
 """
 
 from __future__ import annotations

@@ -31,9 +31,9 @@
 ## 🚀 Instalasi lokal
 
 ```bash
-# 1. Buat & aktifkan environment
-conda create -n xmypro python=3.13 -y
-conda activate xmypro
+# 1. Buat & aktifkan virtual environment
+python -m venv .venv
+.venv\Scripts\activate        # Windows PowerShell: .venv\Scripts\Activate.ps1
 
 # 2. Install dependensi
 pip install -r requirements.txt

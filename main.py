@@ -6,7 +6,6 @@ robust HTTP fallback logic as the CLI and the GUI.
 
 Run::
 
-    conda activate xmypro
     python main.py
 """
 
